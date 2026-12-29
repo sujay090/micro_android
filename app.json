@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "DTD",
+    "slug": "microfinance-agent",
+    "scheme": "dtd",
+    "version": "1.0.1",
+    "runtimeVersion": {
+      "policy": "fingerprint"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/0dfe8696-cb2a-40be-a7bc-566e1d6c996f",
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.dtd.mobile",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "@react-native-community/datetimepicker",
+      "expo-video",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow DTD to select loan disbursement proof photos.",
+          "cameraPermission": "Allow DTD to photograph loan disbursement proof.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "0dfe8696-cb2a-40be-a7bc-566e1d6c996f"
+      }
+    }
+  }
+}
