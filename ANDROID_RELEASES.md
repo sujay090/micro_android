@@ -2,8 +2,8 @@
 
 ## One-time setup
 
-1. Enable GitHub Actions on the Android repository. The local main branch tracks [sujay090/micro_app](https://github.com/sujay090/micro_app).
-2. Create an [Expo access token](https://expo.dev/accounts/max00900/settings/access-tokens) for an account with access to the linked microfinance-agent project. Save it as `EXPO_TOKEN` in [Actions secrets](https://github.com/sujay090/micro_app/settings/secrets/actions). Keep the token out of source code, chats and public app variables.
+1. Enable [GitHub Actions](https://github.com/sujay090/micro_android/actions) on the Android repository. The local main branch tracks [sujay090/micro_android](https://github.com/sujay090/micro_android).
+2. Create an [Expo access token](https://expo.dev/accounts/max00900/settings/access-tokens) for an account with access to the linked microfinance-agent project. Save it as `EXPO_TOKEN` in [Actions secrets](https://github.com/sujay090/micro_android/settings/secrets/actions). Keep the token out of source code, chats and public app variables.
 3. Put the reviewed Android changes and workflow on `main`. The first automatic run stops before publishing if no compatible APK exists.
 4. From the Android project directory, run `npx eas-cli@latest build --platform android --profile production` once. This uses an Expo Build job with the project's Android signing key. The build log gives the APK link.
 5. Install this production APK over the existing DTD app on each phone. Keep the same package ID and signing key. Old production builds without an update channel cannot receive this change remotely.
