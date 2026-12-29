@@ -88,7 +88,7 @@ export function LoginScreen() {
             ) : null}
             <Image source={require("../../assets/dtd-logo.jpeg")} style={styles.logo} />
             <View>
-              <Text style={styles.name}>Door to Door</Text>
+              <Text style={styles.name}>DTD</Text>
               <Text style={styles.caption}>MICRO FINANCE</Text>
             </View>
           </View>
